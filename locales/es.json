@@ -2,27 +2,27 @@
   "player_found": {
     "1": {
       "default": "Players Info",
-      "translated": ""
+      "translated": "Información Jugadores"
     },
     "2": {
       "default": "Found in Game Name:",
-      "translated": ""
+      "translated": "Encontrado Nombre en Juego"
     },
     "3": {
-      "default": "First seen:",
+      "default": "Primera vista:",
       "translated": ""
     },
     "4": {
-      "default": "Last seen:",
+      "default": "Ultima vista:",
       "translated": ""
     },
     "5": {
       "default": "Steam ID:",
-      "translated": ""
+      "translated": "Steam ID:"
     },
     "6": {
       "default": "Eos ID:",
-      "translated": ""
+      "translated": "Eos ID:"
     }
   },
   "myweapons": {
