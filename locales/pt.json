@@ -2,1551 +2,1551 @@
   "player_found": {
     "1": {
       "default": "Players Info",
-      "translated": ""
+      "translated": "Informações do Jogador"
     },
     "2": {
       "default": "Found in Game Name:",
-      "translated": ""
+      "translated": "Nome encontrado no jogo:"
     },
     "3": {
       "default": "First seen:",
-      "translated": ""
+      "translated": "Visto pela primeira vez:"
     },
     "4": {
       "default": "Last seen:",
-      "translated": ""
+      "translated": "Visto pela última vez:"
     },
     "5": {
       "default": "Steam ID:",
-      "translated": ""
+      "translated": "Steam ID:"
     },
     "6": {
       "default": "Eos ID:",
-      "translated": ""
+      "translated": "Eos ID:"
     }
   },
   "myweapons": {
     "1": {
       "default": "Squad Top Weapons player stats all-time.",
-      "translated": ""
+      "translated": "Estatísticas de melhores armas do jogador no Squad — desde sempre."
     },
     "2": {
       "default": "Squad Top Weapons player stats for the Last 30 days.",
-      "translated": ""
+      "translated": "Estatísticas de melhores armas do jogador no Squad — últimos 30 dias."
     },
     "3": {
       "default": "Squad Top Weapons player stats for the Last 7 days.",
-      "translated": ""
+      "translated": "Estatísticas de melhores armas do jogador no Squad — últimos 7 dias."
     },
     "4": {
       "default": "Squad Top Weapons player stats for the Last 24 hours.",
-      "translated": ""
+      "translated": "Estatísticas de melhores armas do jogador no Squad — últimas 24 horas."
     },
     "5": {
       "default": "TOP WEAPONS",
-      "translated": ""
+      "translated": "MELHORES ARMAS"
     },
     "6": {
       "default": "Weapon Kills",
-      "translated": ""
+      "translated": "Abates por Arma"
     },
     "7": {
       "default": "Weapon:",
-      "translated": ""
+      "translated": "Arma:"
     },
     "8": {
       "default": "Total of",
-      "translated": ""
+      "translated": "Total de"
     },
     "9": {
       "default": "Kills",
-      "translated": ""
+      "translated": "Abates"
     },
     "10": {
       "default": "Weapon Deaths:",
-      "translated": ""
+      "translated": "Mortes por Arma:"
     }
   },
   "serverstats": {
     "1": {
       "default": "Squad server Stats all-time.",
-      "translated": ""
+      "translated": "Estatísticas do servidor Squad — desde sempre."
     },
     "2": {
       "default": "Squad server Stats for the Last 30 days.",
-      "translated": ""
+      "translated": "Estatísticas do servidor Squad — últimos 30 dias."
     },
     "3": {
       "default": "Squad server Stats for the Last 7 days.",
-      "translated": ""
+      "translated": "Estatísticas do servidor Squad — últimos 7 dias."
     },
     "4": {
       "default": "Squad server Stats for the Last 24h.",
-      "translated": ""
+      "translated": "Estatísticas do servidor Squad — últimas 24h."
     },
     "5": {
       "default": "Server kill Stats",
-      "translated": ""
+      "translated": "Estatísticas de Abates do Servidor"
     },
     "6": {
       "default": "Total Kills",
-      "translated": ""
+      "translated": "Total de Abates"
     },
     "7": {
       "default": "Total Deaths",
-      "translated": ""
+      "translated": "Total de Mortes"
     },
     "8": {
       "default": "Total Wounds",
-      "translated": ""
+      "translated": "Total de Ferimentos"
     },
     "9": {
       "default": "Teamplayer Stats",
-      "translated": ""
+      "translated": "Estatísticas de Jogo em Equipe"
     },
     "10": {
       "default": "Teamkills",
-      "translated": ""
+      "translated": "Abates Amigos"
     },
     "11": {
       "default": "Total Revives",
-      "translated": ""
+      "translated": "Total de Revividas"
     },
     "12": {
       "default": "Knifekills",
-      "translated": ""
+      "translated": "Abates com Faca"
     },
     "13": {
       "default": "Favorites",
-      "translated": ""
+      "translated": "Favoritos"
     },
     "14": {
       "default": "Favorite Weapon",
-      "translated": ""
+      "translated": "Arma Favorita"
     },
     "15": {
       "default": "Favorite Map",
-      "translated": ""
+      "translated": "Mapa Favorito"
     },
     "16": {
       "default": "Top Victim / Top Nemesis",
-      "translated": ""
+      "translated": "Principal Vítima / Principal Nemesis"
     },
     "17": {
       "default": "Top Revive / Top Revived",
-      "translated": ""
+      "translated": "Mais Reviveu / Mais Revivido"
     },
     "18": {
       "default": "Want more information on player stats?",
-      "translated": ""
+      "translated": "Quer mais informações sobre as estatísticas do jogador?"
     },
     "19": {
       "default": "Use {command}",
-      "translated": ""
+      "translated": "Use {command}"
     },
     "20": {
       "default": "Unknown",
-      "translated": ""
+      "translated": "Desconhecido"
     },
     "21": {
       "default": "is killed {counter} times",
-      "translated": ""
+      "translated": "foi eliminado {counter} vezes"
     },
     "22": {
       "default": "killed {counter} players",
-      "translated": ""
+      "translated": "eliminou {counter} jogadores"
     },
     "24": {
       "default": "revived {counter} players",
-      "translated": ""
+      "translated": "reviveu {counter} jogadores"
     },
     "23": {
       "default": "is revived {counter} times",
-      "translated": ""
+      "translated": "foi revivido {counter} vezes"
     }
   },
   "leaderboard_default": {
     "1": {
       "default": "Leaderboard kill/death AllTime.",
-      "translated": ""
+      "translated": "Ranking de abates/mortes — desde sempre."
     },
     "2": {
       "default": "Leaderboard kill/death for the Last 30 days.",
-      "translated": ""
+      "translated": "Ranking de abates/mortes — últimos 30 dias."
     },
     "3": {
       "default": "Leaderboard kill/death for last week.",
-      "translated": ""
+      "translated": "Ranking de abates/mortes — última semana."
     },
     "4": {
       "default": "Leaderboard kill/death for the last 24h.",
-      "translated": ""
+      "translated": "Ranking de abates/mortes — últimas 24h."
     },
     "5": {
       "default": "TOP 10",
-      "translated": ""
+      "translated": "TOP 10"
     },
     "6": {
       "default": "Kills",
-      "translated": ""
+      "translated": "Abates"
     },
     "7": {
       "default": "and",
-      "translated": ""
+      "translated": "e"
     },
     "8": {
       "default": "deaths",
-      "translated": ""
+      "translated": "mortes"
     }
   },
   "leaderboard": {
     "1": {
       "default": "Leaderboard {leaderboardoption} AllTime.",
-      "translated": ""
+      "translated": "Ranking {leaderboardoption} — desde sempre."
     },
     "2": {
       "default": "Leaderboard {leaderboardoption} for the Last 30 days.",
-      "translated": ""
+      "translated": "Ranking {leaderboardoption} — últimos 30 dias."
     },
     "3": {
       "default": "Leaderboard {leaderboardoption} for last week.",
-      "translated": ""
+      "translated": "Ranking {leaderboardoption} — última semana."
     },
     "4": {
       "default": "Leaderboard {leaderboardoption} for the last 24h.",
-      "translated": ""
+      "translated": "Ranking {leaderboardoption} — últimas 24h."
     },
     "5": {
       "default": "TOP 10",
-      "translated": ""
+      "translated": "TOP 10"
     },
     "6": {
       "default": "Kills",
-      "translated": ""
+      "translated": "Abates"
     },
     "7": {
       "default": "and",
-      "translated": ""
+      "translated": "e"
     },
     "8": {
       "default": "deaths",
-      "translated": ""
+      "translated": "mortes"
     }
   },
   "mysqstatsbyid": {
     "1": {
       "default": "The value is not an SteamID.",
-      "translated": ""
+      "translated": "O valor informado não é um SteamID."
     },
     "2": {
       "default": "Please make sure you use the SteamID64.",
-      "translated": ""
+      "translated": "Por favor, certifique-se de usar o SteamID64."
     },
     "3": {
       "default": "Or use {command} to begin linking your account.",
-      "translated": ""
+      "translated": "Ou use {command} para começar a vincular sua conta."
     },
     "4": {
       "default": "Want more information on player stats?",
-      "translated": ""
+      "translated": "Quer mais informações sobre as estatísticas do jogador?"
     },
     "5": {
       "default": "Use {command}",
-      "translated": ""
+      "translated": "Use {command}"
     },
     "6": {
       "default": "No user data found for the specific SteamID.",
-      "translated": ""
+      "translated": "Nenhum dado de usuário encontrado para o SteamID informado."
     },
     "7": {
       "default": "Please use {command} to begin linking your account.",
-      "translated": ""
+      "translated": "Por favor, use {command} para começar a vincular sua conta."
     }
   },
   "mysqstats": {
     "1": {
       "default": "Your Discord Account is not linked to an In Game Account.",
-      "translated": ""
+      "translated": "Sua conta do Discord não está vinculada a uma conta no jogo."
     },
     "2": {
       "default": "Please use {command} to begin linking your account.",
-      "translated": ""
+      "translated": "Por favor, use {command} para começar a vincular sua conta."
     },
     "3": {
       "default": "Or use {command}",
-      "translated": ""
+      "translated": "Ou use {command}"
     },
     "4": {
       "default": "Command:",
-      "translated": ""
+      "translated": "Comando:"
     },
     "5": {
       "default": "Want more information on player stats?",
-      "translated": ""
+      "translated": "Quer mais informações sobre as estatísticas do jogador?"
     },
     "6": {
       "default": "{option}",
-      "translated": ""
+      "translated": "{option}"
     },
     "7": {
       "default": "{duration}: Return all time stats",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas de todos os tempos"
     },
     "8": {
       "default": "{duration}: Return montly stats. (30 days)",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas mensais. (30 dias)"
     },
     "9": {
       "default": "{duration}: Return weekly stats. (7 days)",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas semanais. (7 dias)"
     },
     "10": {
       "default": "{duration}: Return daily stats. (24 hour)",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas diárias. (24 horas)"
     },
     "11": {
       "default": "If no {option} option is selected, the default is {duration}.",
-      "translated": ""
+      "translated": "Se nenhuma opção {option} for selecionada, o padrão é {duration}."
     },
     "12": {
       "default": "{option}",
-      "translated": ""
+      "translated": "{option}"
     },
     "13": {
       "default": "{seedoption}: Return stats with seeding data.",
-      "translated": ""
+      "translated": "{seedoption}: Retorna estatísticas incluindo dados de seeding."
     },
     "14": {
       "default": "{seedoption}: Return stats with only seeding data.",
-      "translated": ""
+      "translated": "{seedoption}: Retorna estatísticas somente com dados de seeding."
     },
     "15": {
       "default": "{seedoption}: Return stats without seeding data.",
-      "translated": ""
+      "translated": "{seedoption}: Retorna estatísticas sem dados de seeding."
     },
     "16": {
       "default": "If no {option} option is selected, the default is {seedoption}.",
-      "translated": ""
+      "translated": "Se nenhuma opção {option} for selecionada, o padrão é {seedoption}."
     },
     "17": {
       "default": "Example:",
-      "translated": ""
+      "translated": "Exemplo:"
     },
     "18": {
       "default": "Return all stats with seed data",
-      "translated": ""
+      "translated": "Retorna todas as estatísticas com dados de seeding"
     },
     "19": {
       "default": "Use {command}",
-      "translated": ""
+      "translated": "Use {command}"
     },
     "20": {
       "default": "Squad Player Stats all-time.",
-      "translated": ""
+      "translated": "Estatísticas do jogador no Squad — desde sempre."
     },
     "21": {
       "default": "Squad Player Stats for the last 30 days.",
-      "translated": ""
+      "translated": "Estatísticas do jogador no Squad — últimos 30 dias."
     },
     "22": {
       "default": "Squad Player Stats for the last 7 days.",
-      "translated": ""
+      "translated": "Estatísticas do jogador no Squad — últimos 7 dias."
     },
     "23": {
       "default": "Squad Player Stats for the last 24 hours.",
-      "translated": ""
+      "translated": "Estatísticas do jogador no Squad — últimas 24 horas."
     },
     "24": {
       "default": "Players Stats",
-      "translated": ""
+      "translated": "Estatísticas do Jogador"
     },
     "25": {
       "default": "Total Kills",
-      "translated": ""
+      "translated": "Total de Abates"
     },
     "26": {
       "default": "Total Deaths",
-      "translated": ""
+      "translated": "Total de Mortes"
     },
     "27": {
       "default": "K/D Ratio",
-      "translated": ""
+      "translated": "Razão A/M"
     },
     "28": {
       "default": "Total Wounds",
-      "translated": ""
+      "translated": "Total de Ferimentos"
     },
     "29": {
       "default": "Total Wounded",
-      "translated": ""
+      "translated": "Total de Vezes Ferido"
     },
     "30": {
       "default": "Games",
-      "translated": ""
+      "translated": "Partidas"
     },
     "31": {
       "default": "Teamkills",
-      "translated": ""
+      "translated": "Abates Amigos"
     },
     "32": {
       "default": "Total Revives",
-      "translated": ""
+      "translated": "Total de Revividas"
     },
     "33": {
       "default": "Knifekills",
-      "translated": ""
+      "translated": "Abates com Faca"
     },
     "34": {
       "default": "Times Teamkilled",
-      "translated": ""
+      "translated": "Vezes Abatido por Aliados"
     },
     "35": {
       "default": "Total Revived",
-      "translated": ""
+      "translated": "Total de Vezes Revivido"
     },
     "36": {
       "default": "Vehicle kills",
-      "translated": ""
+      "translated": "Abates com Veículos"
     },
     "37": {
       "default": "Favorites",
-      "translated": ""
+      "translated": "Favoritos"
     },
     "38": {
       "default": "Favorite Weapon",
-      "translated": ""
+      "translated": "Arma Favorita"
     },
     "39": {
       "default": "Favorite Map",
-      "translated": ""
+      "translated": "Mapa Favorito"
     },
     "40": {
       "default": "Top Victim / Top Nemesis",
-      "translated": ""
+      "translated": "Principal Vítima / Principal Nemesis"
     },
     "41": {
       "default": "Top Revive / Top Revived",
-      "translated": ""
+      "translated": "Mais Reviveu / Mais Revivido"
     },
     "42": {
       "default": "rank #",
-      "translated": ""
+      "translated": "posição #"
     },
     "43": {
       "default": "Want more information on player stats?",
-      "translated": ""
+      "translated": "Quer mais informações sobre as estatísticas do jogador?"
     },
     "44": {
       "default": "Use {command}",
-      "translated": ""
+      "translated": "Use {command}"
     },
     "45": {
       "default": "Unknown",
-      "translated": ""
+      "translated": "Desconhecido"
     },
     "46": {
       "default": "is killed {counter} times",
-      "translated": ""
+      "translated": "foi eliminado {counter} vezes"
     },
     "47": {
       "default": "is killed by",
-      "translated": ""
+      "translated": "foi eliminado por"
     },
     "48": {
       "default": "times",
-      "translated": ""
+      "translated": "vezes"
     },
     "49": {
       "default": "is revived {counter} times",
-      "translated": ""
+      "translated": "foi revivido {counter} vezes"
     },
     "50": {
       "default": "nobody revived",
-      "translated": ""
+      "translated": "ninguém reviveu"
     },
     "51": {
       "default": "is revived by",
-      "translated": ""
+      "translated": "foi revivido por"
     },
     "52": {
       "default": "times",
-      "translated": ""
+      "translated": "vezes"
     },
     "53": {
       "default": "is not revived.",
-      "translated": ""
+      "translated": "não foi revivido."
     },
     "54": {
       "default": "Unknown",
-      "translated": ""
+      "translated": "Desconhecido"
     }
   },
   "linkaccount_warnings": {
     "1": {
       "default": "Account linking.",
-      "translated": ""
+      "translated": "Vinculação de conta."
     },
     "2": {
       "default": "This account is not allowed to link.",
-      "translated": ""
+      "translated": "Esta conta não tem permissão para vincular."
     },
     "3": {
       "default": "Please contact an admin if support is needed.",
-      "translated": ""
+      "translated": "Por favor, entre em contato com um administrador se precisar de suporte."
     },
     "4": {
       "default": "Banned acount trying to link account",
-      "translated": ""
+      "translated": "Conta banida tentando vincular conta"
     },
     "5": {
       "default": "An on SquadStats banned account have tried to link their account.",
-      "translated": ""
+      "translated": "Uma conta banida no SquadStats tentou vincular sua conta."
     },
     "6": {
       "default": "Name:",
-      "translated": ""
+      "translated": "Nome:"
     },
     "7": {
       "default": "SteamID:",
-      "translated": ""
+      "translated": "SteamID:"
     },
     "8": {
       "default": "DiscordID:",
-      "translated": ""
+      "translated": "DiscordID:"
     },
     "9": {
       "default": "Last IP:",
-      "translated": ""
+      "translated": "Último IP:"
     },
     "10": {
       "default": "Banned:",
-      "translated": ""
+      "translated": "Banido:"
     },
     "11": {
       "default": "Reason:",
-      "translated": ""
+      "translated": "Motivo:"
     }
   },
   "linkaccount": {
     "1": {
       "default": "Account linking.",
-      "translated": ""
+      "translated": "Vinculação de conta."
     },
     "2": {
       "default": "You already linked your account in an other community.",
-      "translated": ""
+      "translated": "Você já vinculou sua conta em outra comunidade."
     },
     "3": {
       "default": "AutoLink completed.",
-      "translated": ""
+      "translated": "Vinculação automática concluída."
     },
     "4": {
       "default": "Your account is now also linked for this community",
-      "translated": ""
+      "translated": "Sua conta agora também está vinculada a esta comunidade"
     },
     "5": {
       "default": "Your linking code is:",
-      "translated": ""
+      "translated": "Seu código de vinculação é:"
     },
     "6": {
       "default": "How to link?",
-      "translated": ""
+      "translated": "Como vincular?"
     },
     "7": {
       "default": "Please use {command}",
-      "translated": ""
+      "translated": "Por favor, use {command}"
     },
     "8": {
       "default": "in-game to link your account.",
-      "translated": ""
+      "translated": "no jogo para vincular sua conta."
     },
     "9": {
       "default": "This code is valid for 48 hours",
-      "translated": ""
+      "translated": "Este código é válido por 48 horas"
     }
   },
   "linkaccountdirectmessage": {
     "1": {
       "default": "Thank you for using the SquadStats Bot!",
-      "translated": ""
+      "translated": "Obrigado por usar o SquadStats Bot!"
     },
     "2": {
       "default": "Unfortunately, the {command} command cannot be used in a Direct Message to the bot yet.",
-      "translated": ""
+      "translated": "Infelizmente, o comando {command} ainda não pode ser usado em mensagem direta para o bot."
     },
     "3": {
       "default": "You can use the command in Discord servers that use SquadStats Bot.",
-      "translated": ""
+      "translated": "Você pode usar o comando em servidores do Discord que utilizam o SquadStats Bot."
     },
     "4": {
       "default": "Below are some (random) examples of communities using SquadStats",
-      "translated": ""
+      "translated": "Abaixo estão alguns exemplos (aleatórios) de comunidades que usam o SquadStats"
     }
   },
   "serverstatus": {
     "1": {
       "default": "Online Players:",
-      "translated": ""
+      "translated": "Jogadores Online:"
     },
     "2": {
       "default": "In queue:",
-      "translated": ""
+      "translated": "Na fila:"
     },
     "3": {
       "default": "Max players:",
-      "translated": ""
+      "translated": "Máximo de jogadores:"
     },
     "4": {
       "default": "Map:",
-      "translated": ""
+      "translated": "Mapa:"
     },
     "5": {
       "default": "Game mode:",
-      "translated": ""
+      "translated": "Modo de jogo:"
     },
     "6": {
       "default": "Map Duration:",
-      "translated": ""
+      "translated": "Duração do Mapa:"
     },
     "7": {
       "default": "Next map:",
-      "translated": ""
+      "translated": "Próximo mapa:"
     },
     "8": {
       "default": "Current map:",
-      "translated": ""
+      "translated": "Mapa atual:"
     },
     "9": {
       "default": "Current Gamemode:",
-      "translated": ""
+      "translated": "Modo de jogo atual:"
     },
     "10": {
       "default": "Next map:",
-      "translated": ""
+      "translated": "Próximo mapa:"
     }
   },
   "serverstatus_map": {
     "1": {
       "default": "Current map:",
-      "translated": ""
+      "translated": "Mapa atual:"
     },
     "2": {
       "default": "Current Gamemode:",
-      "translated": ""
+      "translated": "Modo de jogo atual:"
     },
     "3": {
       "default": "Next map:",
-      "translated": ""
+      "translated": "Próximo mapa:"
     }
   },
   "serverstatus_player": {
     "1": {
       "default": "Online Players:",
-      "translated": ""
+      "translated": "Jogadores Online:"
     },
     "2": {
       "default": "In queue:",
-      "translated": ""
+      "translated": "Na fila:"
     },
     "3": {
       "default": "Max players",
-      "translated": ""
+      "translated": "Máximo de jogadores"
     }
   },
   "serverstatus_time": {
     "1": {
       "default": "Map Duration:",
-      "translated": ""
+      "translated": "Duração do Mapa:"
     }
   },
   "serverstatus_nextmap": {
     "1": {
       "default": "Next Map:",
-      "translated": ""
+      "translated": "Próximo Mapa:"
     }
   },
   "silentcontroller": {
     "1": {
       "default": "Control silent serverinformation messages",
-      "translated": ""
+      "translated": "Controlar mensagens silenciosas de informação do servidor"
     },
     "2": {
       "default": "Send server information.",
-      "translated": ""
+      "translated": "Enviar informações do servidor."
     },
     "3": {
       "default": "Select option below.",
-      "translated": ""
+      "translated": "Selecione uma opção abaixo."
     },
     "4": {
       "default": "It will generate messages sended from the bot.",
-      "translated": ""
+      "translated": "Isso irá gerar mensagens enviadas pelo bot."
     }
   },
   "medalsettings": {
     "1": {
       "default": "Here you will find the current Medal settings.",
-      "translated": ""
+      "translated": "Aqui você encontrará as configurações atuais de Medalhas."
     },
     "2": {
       "default": "Current Settings:",
-      "translated": ""
+      "translated": "Configurações Atuais:"
     },
     "3": {
       "default": "Roles Regular:",
-      "translated": ""
+      "translated": "Cargos Regulares:"
     },
     "4": {
       "default": "Roles Seed:",
-      "translated": ""
+      "translated": "Cargos de Seeding:"
     },
     "5": {
       "default": "Settings Changed",
-      "translated": ""
+      "translated": "Configurações Alteradas"
     },
     "6": {
       "default": "Changed medal setting:",
-      "translated": ""
+      "translated": "Configuração de medalha alterada:"
     },
     "7": {
       "default": "Are you sure?!",
-      "translated": ""
+      "translated": "Você tem certeza?!"
     },
     "8": {
       "default": "Please confirm your action below.",
-      "translated": ""
+      "translated": "Por favor, confirme sua ação abaixo."
     },
     "9": {
       "default": "Press yes if you want the bot to create all the needed roles for the medal function.",
-      "translated": ""
+      "translated": "Pressione sim se quiser que o bot crie todos os cargos necessários para a função de medalhas."
     },
     "10": {
       "default": "It also will set the roleID's in medalsettings.",
-      "translated": ""
+      "translated": "Também serão definidos os IDs dos cargos nas configurações de medalhas."
     },
     "11": {
       "default": "Creating medals.",
-      "translated": ""
+      "translated": "Criando medalhas."
     },
     "12": {
       "default": "The bot started creating the needed roles for the bots medalfunction.",
-      "translated": ""
+      "translated": "O bot começou a criar os cargos necessários para a função de medalhas."
     },
     "13": {
       "default": "It also will set the roleID's in medalsettings.",
-      "translated": ""
+      "translated": "Também serão definidos os IDs dos cargos nas configurações de medalhas."
     },
     "14": {
       "default": "Check the current settings by clicking on the button bellow.",
-      "translated": ""
+      "translated": "Verifique as configurações atuais clicando no botão abaixo."
     },
     "15": {
       "default": "Sometimes the bot isnt able to create all roles at once, if that is the case, please retry.",
-      "translated": ""
+      "translated": "Às vezes o bot não consegue criar todos os cargos de uma vez; nesse caso, tente novamente."
     },
     "16": {
       "default": "Missing permissions",
-      "translated": ""
+      "translated": "Permissões ausentes"
     },
     "17": {
       "default": "The bot is missing permissions to create new roles.",
-      "translated": ""
+      "translated": "O bot não tem permissões para criar novos cargos."
     },
     "18": {
       "default": "Please check the permissions in discord.",
-      "translated": ""
+      "translated": "Por favor, verifique as permissões no Discord."
     },
     "19": {
       "default": "Needed permission is ``Manage Roles``",
-      "translated": ""
+      "translated": "A permissão necessária é ``Gerenciar Cargos``"
     }
   },
   "seedsettings": {
     "1": {
       "default": "Seed Settings Changed",
-      "translated": ""
+      "translated": "Configurações de Seeding Alteradas"
     },
     "2": {
       "default": "Changed setting:",
-      "translated": ""
+      "translated": "Configuração alterada:"
     },
     "3": {
       "default": "Automatic seed messages settings",
-      "translated": ""
+      "translated": "Configurações de mensagens automáticas de seeding"
     },
     "4": {
       "default": "Here you find the current settings for **Automatic** seed bot.",
-      "translated": ""
+      "translated": "Aqui você encontra as configurações atuais do bot de seeding **automático**."
     },
     "5": {
       "default": "Auto Seed\nweekdays:",
-      "translated": ""
+      "translated": "Seeding automático\nnos dias de semana:"
     },
     "6": {
       "default": "Auto Seed\nFridays:",
-      "translated": ""
+      "translated": "Seeding automático\nasNas sextas-feiras:"
     },
     "7": {
       "default": "Auto seed\nWeekends:",
-      "translated": ""
+      "translated": "Seeding automático\nnos finais de semana:"
     },
     "8": {
       "default": "Current seedchannel:",
-      "translated": ""
+      "translated": "Canal de seeding atual:"
     },
     "9": {
       "default": "Current ping groups:",
-      "translated": ""
+      "translated": "Grupos de ping atuais:"
     },
     "10": {
       "default": "Automatic seed messages time",
-      "translated": ""
+      "translated": "Horário das mensagens automáticas de seeding"
     },
     "11": {
       "default": "Specified **Week** Time value is an incorrect time format.",
-      "translated": ""
+      "translated": "O valor de horário especificado para **Semana** está em formato incorreto."
     },
     "12": {
       "default": "Please use ``HH:mm`` Ex. ``14:30``",
-      "translated": ""
+      "translated": "Por favor, use ``HH:mm`` Ex. ``14:30``"
     },
     "13": {
       "default": "The timesetting is not changed.",
-      "translated": ""
+      "translated": "A configuração de horário não foi alterada."
     },
     "14": {
       "default": "Specified **Friday** Time value is an incorrect time format.",
-      "translated": ""
+      "translated": "O valor de horário especificado para **Sexta-feira** está em formato incorreto."
     },
     "15": {
       "default": "Specified **Weekend** Time value is an incorrect time format.",
-      "translated": ""
+      "translated": "O valor de horário especificado para **Final de Semana** está em formato incorreto."
     }
   },
   "botfunctions": {
     "1": {
       "default": "Bot Functions",
-      "translated": ""
+      "translated": "Funções do Bot"
     },
     "2": {
       "default": "Bellow you can enable and disable bot functions.",
-      "translated": ""
+      "translated": "Abaixo você pode ativar e desativar as funções do bot."
     },
     "3": {
       "default": "Current settings changed!",
-      "translated": ""
+      "translated": "Configurações atuais alteradas!"
     },
     "4": {
       "default": "The bot's {botfunction} function is now enabled.",
-      "translated": ""
+      "translated": "A função {botfunction} do bot foi ativada."
     },
     "5": {
       "default": "The bot's {botfunction} function is now disabled.",
-      "translated": ""
+      "translated": "A função {botfunction} do bot foi desativada."
     }
   },
   "botsettings": {
     "1": {
       "default": "Current Settings",
-      "translated": ""
+      "translated": "Configurações Atuais"
     },
     "2": {
       "default": "Settings Changed",
-      "translated": ""
+      "translated": "Configurações Alteradas"
     },
     "3": {
       "default": "Changed bot setting:",
-      "translated": ""
+      "translated": "Configuração do bot alterada:"
     }
   },
   "help_serverstatus": {
     "1": {
       "default": "Command:\n{command} {commandoption}``",
-      "translated": ""
+      "translated": "Comando:\n{command} {commandoption}``"
     },
     "2": {
       "default": "{optionall}: Return all server status information.",
-      "translated": ""
+      "translated": "{optionall}: Retorna todas as informações de status do servidor."
     },
     "3": {
       "default": "{optionmap}: Return current map information.",
-      "translated": ""
+      "translated": "{optionmap}: Retorna informações do mapa atual."
     },
     "4": {
       "default": "{optionnextmap}: Return next map information.",
-      "translated": ""
+      "translated": "{optionnextmap}: Retorna informações do próximo mapa."
     },
     "5": {
       "default": "{optionplayers}: Return current player amount information.",
-      "translated": ""
+      "translated": "{optionplayers}: Retorna informações sobre a quantidade de jogadores atualmente."
     },
     "6": {
       "default": "{optiontime}: Return current game duration information.",
-      "translated": ""
+      "translated": "{optiontime}: Retorna informações sobre a duração atual da partida."
     },
     "7": {
       "default": "If no {option} is selected, the default is {optionall}.",
-      "translated": ""
+      "translated": "Se nenhuma opção {option} for selecionada, o padrão é {optionall}."
     },
     "8": {
       "default": "Examples:",
-      "translated": ""
+      "translated": "Exemplos:"
     },
     "9": {
       "default": "{command}: Return all server information.",
-      "translated": ""
+      "translated": "{command}: Retorna todas as informações do servidor."
     },
     "10": {
       "default": "{Command} {optionall}: Return all server information.",
-      "translated": ""
+      "translated": "{Command} {optionall}: Retorna todas as informações do servidor."
     },
     "11": {
       "default": "{Command} {optionmap}: Return current map information.",
-      "translated": ""
+      "translated": "{Command} {optionmap}: Retorna informações do mapa atual."
     }
   },
   "help_statsbot": {
     "1": {
       "default": "Instructions on how to use the bot for playerstats.",
-      "translated": ""
+      "translated": "Instruções sobre como usar o bot para estatísticas de jogadores."
     },
     "2": {
       "default": "Below you will find information on how to use the Statsbot.",
-      "translated": ""
+      "translated": "Abaixo você encontrará informações sobre como usar o Statsbot."
     },
     "3": {
       "default": "You also find a list with all the available options.",
-      "translated": ""
+      "translated": "Você também encontrará uma lista com todas as opções disponíveis."
     },
     "4": {
       "default": "Command:\n{command} {commandoption1} {commandoption2}``",
-      "translated": ""
+      "translated": "Comando:\n{command} {commandoption1} {commandoption2}``"
     },
     "5": {
       "default": "Return Player stats information",
-      "translated": ""
+      "translated": "Retorna informações de estatísticas do jogador"
     },
     "6": {
       "default": "Return Player by id stats information",
-      "translated": ""
+      "translated": "Retorna informações de estatísticas do jogador por ID"
     },
     "7": {
       "default": "Return Player weapon stats information",
-      "translated": ""
+      "translated": "Retorna informações de estatísticas de armas do jogador"
     },
     "8": {
       "default": "Return server stats information",
-      "translated": ""
+      "translated": "Retorna informações de estatísticas do servidor"
     },
     "9": {
       "default": "Return Player Top 10 player information",
-      "translated": ""
+      "translated": "Retorna informações do Top 10 de jogadores"
     },
     "10": {
       "default": "{duration}: Return all time stats",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas de todos os tempos"
     },
     "11": {
       "default": "{duration}: Return montly stats. (30 days)",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas mensais. (30 dias)"
     },
     "12": {
       "default": "{duration}: Return weekly stats. (7 days)",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas semanais. (7 dias)"
     },
     "13": {
       "default": "{duration}: Return daily stats. (24 hour)",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas diárias. (24 horas)"
     },
     "14": {
       "default": "If no {option} option is selected, the default is {duration}.",
-      "translated": ""
+      "translated": "Se nenhuma opção {option} for selecionada, o padrão é {duration}."
     },
     "15": {
       "default": "{seedoption}: Return stats with seeding data.",
-      "translated": ""
+      "translated": "{seedoption}: Retorna estatísticas incluindo dados de seeding."
     },
     "16": {
       "default": "{seedoption}: Return stats with only seeding data.",
-      "translated": ""
+      "translated": "{seedoption}: Retorna estatísticas somente com dados de seeding."
     },
     "17": {
       "default": "{seedoption}: Return stats without seeding data.",
-      "translated": ""
+      "translated": "{seedoption}: Retorna estatísticas sem dados de seeding."
     },
     "18": {
       "default": "If no {option} option is selected, the default is {seedoption}.",
-      "translated": ""
+      "translated": "Se nenhuma opção {option} for selecionada, o padrão é {seedoption}."
     }
   },
   "seedcontroller": {
     "1": {
       "default": "Automatic seed messages settings",
-      "translated": ""
+      "translated": "Configurações de mensagens automáticas de seeding"
     },
     "2": {
       "default": "Current settings for **Automatic** seed messages.",
-      "translated": ""
+      "translated": "Configurações atuais para mensagens de seeding **automático**."
     },
     "3": {
       "default": "Here you can turn the automatic seed messages on or off.",
-      "translated": ""
+      "translated": "Aqui você pode ativar ou desativar as mensagens automáticas de seeding."
     },
     "4": {
       "default": "The bot will start sending messages on the set time.",
-      "translated": ""
+      "translated": "O bot começará a enviar mensagens no horário configurado."
     },
     "5": {
       "default": "Auto Seed\nweekdays:",
-      "translated": ""
+      "translated": "Seeding automático\nnos dias de semana:"
     },
     "6": {
       "default": "Auto Seed\nFridays:",
-      "translated": ""
+      "translated": "Seeding automático\nnas sextas-feiras:"
     },
     "7": {
       "default": "Auto seed\nWeekends:",
-      "translated": ""
+      "translated": "Seeding automático\nnos finais de semana:"
     },
     "8": {
       "default": "Additional changes can be made using the {command} command.",
-      "translated": ""
+      "translated": "Alterações adicionais podem ser feitas usando o comando {command}."
     },
     "9": {
       "default": "{option} Will send 1 (one) seed message and update it.",
-      "translated": ""
+      "translated": "{option} Enviará 1 (uma) mensagem de seeding e a atualizará."
     },
     "10": {
       "default": "{option} Will send new message at all updates.",
-      "translated": ""
+      "translated": "{option} Enviará uma nova mensagem a cada atualização."
     },
     "11": {
       "default": "Here you find the current settings for **Automatic** seed bot.",
-      "translated": ""
+      "translated": "Aqui você encontra as configurações atuais do bot de seeding **automático**."
     },
     "12": {
       "default": "Current seedchannel",
-      "translated": ""
+      "translated": "Canal de seeding atual"
     },
     "13": {
       "default": "Auto Delete seed messages",
-      "translated": ""
+      "translated": "Excluir automaticamente mensagens de seeding"
     },
     "14": {
       "default": "Automatic seed messages has turned On",
-      "translated": ""
+      "translated": "Mensagens automáticas de seeding foram ativadas"
     },
     "15": {
       "default": "Automatic seed messages has turned Off",
-      "translated": ""
+      "translated": "Mensagens automáticas de seeding foram desativadas"
     },
     "16": {
       "default": "Automatic seed messages controller",
-      "translated": ""
+      "translated": "Controlador de mensagens automáticas de seeding"
     },
     "17": {
       "default": "Control the Automatic seed messages",
-      "translated": ""
+      "translated": "Controlar as mensagens automáticas de seeding"
     },
     "18": {
       "default": "Seed bot started",
-      "translated": ""
+      "translated": "Bot de seeding iniciado"
     },
     "19": {
       "default": "It will generate messages until match is live",
-      "translated": ""
+      "translated": "Serão geradas mensagens até a partida entrar ao vivo"
     },
     "20": {
       "default": "Seed bot stopped",
-      "translated": ""
+      "translated": "Bot de seeding parado"
     },
     "21": {
       "default": "The seed bot stopped generating messages",
-      "translated": ""
+      "translated": "O bot de seeding parou de gerar mensagens"
     },
     "22": {
       "default": "Seed bot deleted all messages.",
-      "translated": ""
+      "translated": "O bot de seeding excluiu todas as mensagens."
     },
     "23": {
       "default": "The seed bot cleared the seeding channel.",
-      "translated": ""
+      "translated": "O bot de seeding limpou o canal de seeding."
     },
     "24": {
       "default": "Manual seedbot controller",
-      "translated": ""
+      "translated": "Controlador manual do bot de seeding"
     },
     "25": {
       "default": "Here you are able to control the seed bot manually, you can start the seeding process here directly.",
-      "translated": ""
+      "translated": "Aqui você pode controlar o bot de seeding manualmente e iniciar o processo de seeding diretamente."
     },
     "26": {
       "default": "Probably because you want to start seeding earlier or at a different time.",
-      "translated": ""
+      "translated": "Provavelmente porque você deseja iniciar o seeding mais cedo ou em um horário diferente."
     },
     "27": {
       "default": "{option} Will send 1 (one) seed message and update it.",
-      "translated": ""
+      "translated": "{option} Enviará 1 (uma) mensagem de seeding e a atualizará."
     },
     "28": {
       "default": "{option} Will send new message at all updates.",
-      "translated": ""
+      "translated": "{option} Enviará uma nova mensagem a cada atualização."
     }
   },
   "medals": {
     "1": {
       "default": "Player qualified for a medal!!",
-      "translated": ""
+      "translated": "Jogador qualificado para uma medalha!!"
     },
     "2": {
       "default": "You qualified for a {medal} medal {user}!!",
-      "translated": ""
+      "translated": "Você se qualificou para a medalha {medal} {user}!!"
     },
     "3": {
       "default": "You can claim the role/medal by using the command {command} in {channel}",
-      "translated": ""
+      "translated": "Você pode reivindicar o cargo/medalha usando o comando {command} em {channel}"
     },
     "4": {
       "default": "This also give you access to the {channel} channel.",
-      "translated": ""
+      "translated": "Isso também lhe dará acesso ao canal {channel}."
     },
     "5": {
       "default": "You have earned a medal!",
-      "translated": ""
+      "translated": "Você ganhou uma medalha!"
     },
     "6": {
       "default": "Congratulations {player}!!",
-      "translated": ""
+      "translated": "Parabéns {player}!!"
     },
     "7": {
       "default": "You have received the {medal} medal.",
-      "translated": ""
+      "translated": "Você recebeu a medalha {medal}."
     },
     "8": {
       "default": "You will keep the medal at least till {time}",
-      "translated": ""
+      "translated": "Você manterá a medalha pelo menos até {time}"
     },
     "9": {
       "default": "This also give you access to the {channel} channel.",
-      "translated": ""
+      "translated": "Isso também lhe dará acesso ao canal {channel}."
     },
     "10": {
       "default": "An medal is earned!",
-      "translated": ""
+      "translated": "Uma medalha foi conquistada!"
     },
     "11": {
       "default": "Congratulations to {player}!!",
-      "translated": ""
+      "translated": "Parabéns a {player}!!"
     },
     "12": {
       "default": "This player have received the {medal} medal.",
-      "translated": ""
+      "translated": "Este jogador recebeu a medalha {medal}."
     },
     "13": {
       "default": "And will keep the medal at least till {time}",
-      "translated": ""
+      "translated": "E manterá a medalha pelo menos até {time}"
     },
     "14": {
       "default": "This also give you access to the {channel} channel.",
-      "translated": ""
+      "translated": "Isso também dará acesso ao canal {channel}."
     },
     "15": {
       "default": "Congratulations {player}!!",
-      "translated": ""
+      "translated": "Parabéns {player}!!"
     },
     "16": {
       "default": "Medal claim has expired!!",
-      "translated": ""
+      "translated": "A reivindicação da medalha expirou!!"
     },
     "17": {
       "default": "The claim on your {medal} medal has expired {user}.",
-      "translated": ""
+      "translated": "A reivindicação da sua medalha {medal} expirou, {user}."
     },
     "18": {
       "default": "You can reclaim the role/medal by using the command {command} in {channel}",
-      "translated": ""
+      "translated": "Você pode reivindicar novamente o cargo/medalha usando o comando {command} em {channel}"
     }
   },
   "seedbot": {
     "1": {
       "default": "We started Seeding! Come help us!",
-      "translated": ""
+      "translated": "Iniciamos o Seeding! Venha nos ajudar!"
     }
   },
   "help_mysqstats": {
     "1": {
       "default": "Instructions on how to use the bot.",
-      "translated": ""
+      "translated": "Instruções sobre como usar o bot."
     },
     "2": {
       "default": "Below you will find information on how to use the {command} command.",
-      "translated": ""
+      "translated": "Abaixo você encontrará informações sobre como usar o comando {command}."
     },
     "3": {
       "default": "You also find a list with all the available options.",
-      "translated": ""
+      "translated": "Você também encontrará uma lista com todas as opções disponíveis."
     },
     "4": {
       "default": "Command:\n{command} {commandoption1} {commandoption2}``",
-      "translated": ""
+      "translated": "Comando:\n{command} {commandoption1} {commandoption2}``"
     },
     "5": {
       "default": "{duration}: Return all time stats",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas de todos os tempos"
     },
     "6": {
       "default": "{duration}: Return montly stats. (30 days)",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas mensais. (30 dias)"
     },
     "7": {
       "default": "{duration}: Return weekly stats. (7 days)",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas semanais. (7 dias)"
     },
     "8": {
       "default": "{duration}: Return daily stats. (24 hour)",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas diárias. (24 horas)"
     },
     "9": {
       "default": "If no {option} option is selected, the default is {duration}.",
-      "translated": ""
+      "translated": "Se nenhuma opção {option} for selecionada, o padrão é {duration}."
     },
     "10": {
       "default": "{seedoption}: Return stats with seeding data.",
-      "translated": ""
+      "translated": "{seedoption}: Retorna estatísticas incluindo dados de seeding."
     },
     "11": {
       "default": "{seedoption}: Return stats with only seeding data.",
-      "translated": ""
+      "translated": "{seedoption}: Retorna estatísticas somente com dados de seeding."
     },
     "12": {
       "default": "{seedoption}: Return stats without seeding data.",
-      "translated": ""
+      "translated": "{seedoption}: Retorna estatísticas sem dados de seeding."
     },
     "13": {
       "default": "If no {option} option is selected, the default is {seedoption}.",
-      "translated": ""
+      "translated": "Se nenhuma opção {option} for selecionada, o padrão é {seedoption}."
     },
     "14": {
       "default": "Example:",
-      "translated": ""
+      "translated": "Exemplo:"
     },
     "15": {
       "default": "{command}: Return montly stats without seed data",
-      "translated": ""
+      "translated": "{command}: Retorna estatísticas mensais sem dados de seeding"
     },
     "16": {
       "default": "{command}: Return all stats without seed data",
-      "translated": ""
+      "translated": "{command}: Retorna todas as estatísticas sem dados de seeding"
     },
     "17": {
       "default": "{command}: Return all stats with seed data",
-      "translated": ""
+      "translated": "{command}: Retorna todas as estatísticas com dados de seeding"
     }
   },
   "help_mysqstatsbyid": {
     "1": {
       "default": "Instructions on how to use the bot.",
-      "translated": ""
+      "translated": "Instruções sobre como usar o bot."
     },
     "2": {
       "default": "Below you will find information on how to use the {command} command.",
-      "translated": ""
+      "translated": "Abaixo você encontrará informações sobre como usar o comando {command}."
     },
     "3": {
       "default": "You also find a list with all the available options.",
-      "translated": ""
+      "translated": "Você também encontrará uma lista com todas as opções disponíveis."
     },
     "4": {
       "default": "Command:\n{command} {commandoption1} {commandoption2}``",
-      "translated": ""
+      "translated": "Comando:\n{command} {commandoption1} {commandoption2}``"
     },
     "5": {
       "default": "{duration}: Return all time stats",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas de todos os tempos"
     },
     "6": {
       "default": "{duration}: Return montly stats. (30 days)",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas mensais. (30 dias)"
     },
     "7": {
       "default": "{duration}: Return weekly stats. (7 days)",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas semanais. (7 dias)"
     },
     "8": {
       "default": "{duration}: Return daily stats. (24 hour)",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas diárias. (24 horas)"
     },
     "9": {
       "default": "If no {option} option is selected, the default is {duration}.",
-      "translated": ""
+      "translated": "Se nenhuma opção {option} for selecionada, o padrão é {duration}."
     },
     "10": {
       "default": "{seedoption}: Return stats with seeding data.",
-      "translated": ""
+      "translated": "{seedoption}: Retorna estatísticas incluindo dados de seeding."
     },
     "11": {
       "default": "{seedoption}: Return stats with only seeding data.",
-      "translated": ""
+      "translated": "{seedoption}: Retorna estatísticas somente com dados de seeding."
     },
     "12": {
       "default": "{seedoption}: Return stats without seeding data.",
-      "translated": ""
+      "translated": "{seedoption}: Retorna estatísticas sem dados de seeding."
     },
     "13": {
       "default": "If no {option} option is selected, the default is {seedoption}.",
-      "translated": ""
+      "translated": "Se nenhuma opção {option} for selecionada, o padrão é {seedoption}."
     },
     "14": {
       "default": "Example:",
-      "translated": ""
+      "translated": "Exemplo:"
     },
     "15": {
       "default": "{command}: Return montly stats without seed data",
-      "translated": ""
+      "translated": "{command}: Retorna estatísticas mensais sem dados de seeding"
     },
     "16": {
       "default": "{command}: Return all stats without seed data",
-      "translated": ""
+      "translated": "{command}: Retorna todas as estatísticas sem dados de seeding"
     },
     "17": {
       "default": "{command}: Return all stats with seed data",
-      "translated": ""
+      "translated": "{command}: Retorna todas as estatísticas com dados de seeding"
     }
   },
   "help_linksqstats": {
     "1": {
       "default": "Instructions on how to link the statsbot.",
-      "translated": ""
+      "translated": "Instruções sobre como vincular o statsbot."
     },
     "2": {
       "default": "Below you will find information on how to link your account the {clanname} {botname}.",
-      "translated": ""
+      "translated": "Abaixo você encontrará informações sobre como vincular sua conta ao {clanname} {botname}."
     },
     "3": {
       "default": "How to link your discord to you in-game account?",
-      "translated": ""
+      "translated": "Como vincular seu Discord à sua conta no jogo?"
     },
     "4": {
       "default": "Please use {command} in {statschannel} channel To receive a linkcode to link your account to an in-game account.",
-      "translated": ""
+      "translated": "Por favor, use {command} no canal {statschannel} para receber um código de vinculação e associar sua conta a uma conta no jogo."
     },
     "5": {
       "default": "In reply to this command, you will receive the linkcode.",
-      "translated": ""
+      "translated": "Em resposta a este comando, você receberá o código de vinculação."
     },
     "6": {
       "default": "Following, start Squad, connect to our server and use {command} in-game to link your account.",
-      "translated": ""
+      "translated": "Em seguida, inicie o Squad, conecte-se ao nosso servidor e use {command} no jogo para vincular sua conta."
     }
   },
   "help_myweapons": {
     "1": {
       "default": "Instructions on how to use the bot.",
-      "translated": ""
+      "translated": "Instruções sobre como usar o bot."
     },
     "2": {
       "default": "Below you will find information on how to use the {command} command.",
-      "translated": ""
+      "translated": "Abaixo você encontrará informações sobre como usar o comando {command}."
     },
     "3": {
       "default": "You also find a list with all the available options.",
-      "translated": ""
+      "translated": "Você também encontrará uma lista com todas as opções disponíveis."
     },
     "4": {
       "default": "Command:\n{command} {commandoption1} {commandoption2}``",
-      "translated": ""
+      "translated": "Comando:\n{command} {commandoption1} {commandoption2}``"
     },
     "5": {
       "default": "{duration}: Return all time stats",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas de todos os tempos"
     },
     "6": {
       "default": "{duration}: Return montly stats. (30 days)",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas mensais. (30 dias)"
     },
     "7": {
       "default": "{duration}: Return weekly stats. (7 days)",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas semanais. (7 dias)"
     },
     "8": {
       "default": "{duration}: Return daily stats. (24 hour)",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas diárias. (24 horas)"
     },
     "9": {
       "default": "If no {option} option is selected, the default is {duration}.",
-      "translated": ""
+      "translated": "Se nenhuma opção {option} for selecionada, o padrão é {duration}."
     },
     "10": {
       "default": "{seedoption}: Return stats with seeding data.",
-      "translated": ""
+      "translated": "{seedoption}: Retorna estatísticas incluindo dados de seeding."
     },
     "11": {
       "default": "{seedoption}: Return stats with only seeding data.",
-      "translated": ""
+      "translated": "{seedoption}: Retorna estatísticas somente com dados de seeding."
     },
     "12": {
       "default": "{seedoption}: Return stats without seeding data.",
-      "translated": ""
+      "translated": "{seedoption}: Retorna estatísticas sem dados de seeding."
     },
     "13": {
       "default": "If no {option} option is selected, the default is {seedoption}.",
-      "translated": ""
+      "translated": "Se nenhuma opção {option} for selecionada, o padrão é {seedoption}."
     },
     "14": {
       "default": "Example:",
-      "translated": ""
+      "translated": "Exemplo:"
     },
     "15": {
       "default": "{command}: Return montly stats without seed data",
-      "translated": ""
+      "translated": "{command}: Retorna estatísticas mensais sem dados de seeding"
     },
     "16": {
       "default": "{command}: Return all stats without seed data",
-      "translated": ""
+      "translated": "{command}: Retorna todas as estatísticas sem dados de seeding"
     },
     "17": {
       "default": "{command}: Return all stats with seed data",
-      "translated": ""
+      "translated": "{command}: Retorna todas as estatísticas com dados de seeding"
     }
   },
   "help_serverstats": {
     "1": {
       "default": "Instructions on how to use the bot.",
-      "translated": ""
+      "translated": "Instruções sobre como usar o bot."
     },
     "2": {
       "default": "Below you will find information on how to use the {command} command.",
-      "translated": ""
+      "translated": "Abaixo você encontrará informações sobre como usar o comando {command}."
     },
     "3": {
       "default": "You also find a list with all the available options.",
-      "translated": ""
+      "translated": "Você também encontrará uma lista com todas as opções disponíveis."
     },
     "4": {
       "default": "Command:\n{command} {commandoption1} {commandoption2}``",
-      "translated": ""
+      "translated": "Comando:\n{command} {commandoption1} {commandoption2}``"
     },
     "5": {
       "default": "{duration}: Return all time stats",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas de todos os tempos"
     },
     "6": {
       "default": "{duration}: Return montly stats. (30 days)",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas mensais. (30 dias)"
     },
     "7": {
       "default": "{duration}: Return weekly stats. (7 days)",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas semanais. (7 dias)"
     },
     "8": {
       "default": "{duration}: Return daily stats. (24 hour)",
-      "translated": ""
+      "translated": "{duration}: Retorna estatísticas diárias. (24 horas)"
     },
     "9": {
       "default": "If no {option} option is selected, the default is {duration}.",
-      "translated": ""
+      "translated": "Se nenhuma opção {option} for selecionada, o padrão é {duration}."
     },
     "10": {
       "default": "{seedoption}: Return stats with seeding data.",
-      "translated": ""
+      "translated": "{seedoption}: Retorna estatísticas incluindo dados de seeding."
     },
     "11": {
       "default": "{seedoption}: Return stats with only seeding data.",
-      "translated": ""
+      "translated": "{seedoption}: Retorna estatísticas somente com dados de seeding."
     },
     "12": {
       "default": "{seedoption}: Return stats without seeding data.",
-      "translated": ""
+      "translated": "{seedoption}: Retorna estatísticas sem dados de seeding."
     },
     "13": {
       "default": "If no {option} option is selected, the default is {seedoption}.",
-      "translated": ""
+      "translated": "Se nenhuma opção {option} for selecionada, o padrão é {seedoption}."
     },
     "14": {
       "default": "Example:",
-      "translated": ""
+      "translated": "Exemplo:"
     },
     "15": {
       "default": "{command}: Return montly stats without seed data",
-      "translated": ""
+      "translated": "{command}: Retorna estatísticas mensais sem dados de seeding"
     },
     "16": {
       "default": "{command}: Return all stats without seed data",
-      "translated": ""
+      "translated": "{command}: Retorna todas as estatísticas sem dados de seeding"
     },
     "17": {
       "default": "{command}: Return all stats with seed data",
-      "translated": ""
+      "translated": "{command}: Retorna todas as estatísticas com dados de seeding"
     }
   },
   "help_leaderboard": {
     "1": {
       "default": "Instructions on how to use the bot.",
-      "translated": ""
+      "translated": "Instruções sobre como usar o bot."
     }
   },
   "help_setupbot": {
     "1": {
       "default": "Instructions on how to use the bot.",
-      "translated": ""
+      "translated": "Instruções sobre como usar o bot."
     }
   },
   "help_botsettings": {
     "1": {
       "default": "Instructions on how to use the bot.",
-      "translated": ""
+      "translated": "Instruções sobre como usar o bot."
     }
   },
   "help_seedsettings": {
     "1": {
       "default": "Instructions on how to use the bot.",
-      "translated": ""
+      "translated": "Instruções sobre como usar o bot."
     }
   },
   "help_seedcontroller": {
     "1": {
       "default": "Instructions on how to use the bot.",
-      "translated": ""
+      "translated": "Instruções sobre como usar o bot."
     }
   },
   "help_silentcontroller": {
     "1": {
       "default": "Instructions on how to use the bot.",
-      "translated": ""
+      "translated": "Instruções sobre como usar o bot."
     }
   },
   "help_seedbot": {
     "1": {
       "default": "Automatic seed messages help",
-      "translated": ""
+      "translated": "Ajuda para mensagens automáticas de seeding"
     }
   },
   "help_errors": {
     "1": {
       "default": "Error using the help command.",
-      "translated": ""
+      "translated": "Erro ao usar o comando de ajuda."
     },
     "2": {
       "default": "Please use only one of the two options for the help command.",
-      "translated": ""
+      "translated": "Por favor, use apenas uma das duas opções para o comando de ajuda."
     },
     "3": {
       "default": "Only {botoption} or {commandoption}.",
-      "translated": ""
+      "translated": "Apenas {botoption} ou {commandoption}."
     },
     "4": {
       "default": "Or select the help subject below.",
-      "translated": ""
+      "translated": "Ou selecione o assunto da ajuda abaixo."
     }
   },
   "disabled_function": {
     "1": {
       "default": "This function is disabled by this community.",
-      "translated": ""
+      "translated": "Esta função está desativada por esta comunidade."
     },
     "2": {
       "default": "For more information ask an admin, they have the option of activating this function if they wish.",
-      "translated": ""
+      "translated": "Para mais informações, pergunte a um administrador; ele tem a opção de ativar esta função se desejar."
     }
   }
 }
